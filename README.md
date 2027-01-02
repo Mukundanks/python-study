@@ -5,5 +5,5 @@ I wanted to study python again for quite long, but was quite lazy in doing that.
 Approaches: 
 1. Start with basic exercises.
 2. Go back and update (1)
-3.
+3. Build more
 4.
